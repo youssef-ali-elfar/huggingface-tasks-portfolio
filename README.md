@@ -9,8 +9,6 @@ Each notebook is self-contained: it loads a pretrained model, runs it on a sampl
 input, and (where it makes sense) wraps it in a tiny [Gradio](https://www.gradio.app/)
 demo app.
 
-> Replace `YOUR_USERNAME` below with your actual GitHub username/repo path once this
-> is pushed, so the "Open in Colab" badges work.
 
 ## 📒 Notebooks
 
