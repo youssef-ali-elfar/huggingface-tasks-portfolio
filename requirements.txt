@@ -1,0 +1,15 @@
+transformers
+datasets
+torch
+torchvision
+timm
+soundfile
+librosa
+gradio
+gtts
+inflect
+phonemizer
+pillow
+requests
+matplotlib
+numpy

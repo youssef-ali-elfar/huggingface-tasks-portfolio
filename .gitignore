@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+venv/
+.venv/
+
+# Generated media from running the notebooks
+*.mp3
+*.wav
+narrated_text.mp3
+speech.wav
+
+# OS / editor
+.DS_Store
+.vscode/
